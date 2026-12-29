@@ -34,3 +34,14 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+
+Techstack & tools we are using in this
+
+email: mail.jatinsaini@gmail.com
+
+- NextJs - node js framework
+- Clerk (clerk.com) - Auth, SignIn, SingUp, billing (Start charging money)
+- posthog (https://posthog.com) : Every features we are building will ship with its own event.
+- prisma:  (https://www.prisma.io/) : PostgresDB
+- codeRabbit (https://www.coderabbit.ai): Code Reviewer 
