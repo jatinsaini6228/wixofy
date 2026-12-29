@@ -1,4 +1,4 @@
-# Folio
+# Wixofy
 
 An AI site builder for one-page sites: portfolios, landing pages and link pages. A user describes what they need or pastes a resume, an AI agent designs and writes the page section by section, the user edits it by hand or by asking, and one click publishes it.
 
@@ -12,6 +12,7 @@ An AI site builder for one-page sites: portfolios, landing pages and link pages.
 - No UI component library, no editor library
 
 ## Working
+- Treat `~/Downloads/mac-workspace/projects/wixofy` (`/Users/jatinsaini/Downloads/mac-workspace/projects/wixofy`) as the project root directory. Work exclusively inside this project.
 - Use pnpm.
 - Before you say a step is done, make sure lint, type checks and the build pass.
 
@@ -38,3 +39,6 @@ Treat this as a real product with paying users, not a demo.
 - Every AI call is traced in PostHog.
 - Never commit secrets. Keep `.env.example` up to date.
 - Before using Clerk, PostHog or Prisma, read their installed skill or current docs. Don't rely on memory.
+
+## Spec
+The spec and the build order are in `docs/spec.md`. Before you start a step, read that step there.
